@@ -1,5 +1,7 @@
 # omaliga-agent-self-evaluation
 
+Publicado y mantenido por [omaligam](https://github.com/omaligam).
+
 Skill para Claude Code.
 
 ## Instalación
